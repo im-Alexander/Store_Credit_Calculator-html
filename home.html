@@ -1,0 +1,130 @@
+<html>
+    <head>
+        <title>Store Credit Calculator</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js"></script>
+    </head>
+    <body onload="update()" onclick="update()" onkeyup="update()">
+        <h1 id="header">Store Credit Calculator</h1>
+        <div id="leftDiv">
+            <h2 id="tournamentSettingsTitle">
+                Tournament Settings
+            </h2>
+            <table class="settingsTable">
+                <tr>
+                    <td class="leftText cell">
+                        <a id="numberOfPlayersTitle">
+                            Number of Players:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="numberOfPlayers" class="input" min="2" value="4" tabindex="1">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="entryCostTitle">
+                            Entry Cost:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="entryCost" class="input" min="0" value="10" tabindex="2">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="everybodyGetsTitle">
+                            Everybody Gets:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="everybodyGets" class="input" min="0" value="5" tabindex="3">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <img id = infoIcon src="info.png" title="add all the points from the final standings (4 players is usually 18 points)">
+                        <a id="totalPointsTitle">
+                            Total Points:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="totalPoints" class="input" min="0" value="18" tabindex="4">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="totalStoreCredit">
+                            Total Store Credit:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <a id="totalStoreCreditValue"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="storeCreditReservedTitle">
+                            Store Credit Reserved:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <a id="storeCreditReservedValue"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="storeCreditPerPointTitle">
+                            Store Credit Per Point:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <a id="storeCreditPerPointValue"></a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a id="percentageTitle">
+                            Percentage:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="percentage" class="input" min="0" max="200" value="100" tabindex="5">
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div id="rightDiv">
+                <h2 id="playerSettingsTitle">
+                    Player Settings
+                </h2>
+            <table class="settingsTable">
+                <tr>
+                    <td class="leftText cell">
+                        <a id="playerPointsTitle">
+                            Player Points:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="playerPoints" class="input" min="0" value="0" tabindex="6">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a class="storeCreditReceivedTitle">
+                            Store Credit Received:
+                        </a>
+                    </td>
+                    <td class="cell" id="storeCreditReceivedCell">
+                        <a id="storeCreditReceivedValue"></a>
+                    </td>
+                </tr>
+            </table>
+            <div id="buttonsDiv">
+                <button id="addToListBtn" onclick="updateList()">Add to List</button>
+                <button id="clearListBtn" onclick="clearList()">Clear List</button>
+                <div id="listDiv"></div>
+            </div>
+        </div>
+    </body>
+</html>
