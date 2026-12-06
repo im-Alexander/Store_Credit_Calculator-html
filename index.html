@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Credit Calculator</title>
+    <link rel="stylesheet" href="./Assets/styles.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+</head>
+
+<body>
+    <h1 class="header">Store Credit Calculator</h1>
+
+    <div class="container">
+        <div class="settingsTable">
+            <table class="settingsTable">
+                <tr>
+                    <td class="leftText cell">
+                        <a>
+                            Top Cut:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="topCut" class="input" min="2" value="4" tabindex="1">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a>
+                            <img id=infoIcon src="./Assets/Images/info.png" title="Number of players X entry cost.">
+                            Total Prize Pool:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="totalPrizePool" class="input" min="0" value="40" tabindex="2">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a>
+                            Everybody Gets:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="everybodyGets" class="input" min="0" value="5" tabindex="3">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <img id=infoIcon src="./Assets/Images/info.png" title="Add all the points from the top cut">
+                        <a>
+                            Total Points:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="totalPoints" class="input" min="0" value="18" tabindex="4">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a>
+                            <img id=infoIcon src="./Assets/Images/info.png"
+                                title="The number of points the top player got.">
+                            Highest Score:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="highestScore" class="input" min="0" value="9" tabindex="5">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="leftText cell">
+                        <a>
+                            Percentage:
+                        </a>
+                    </td>
+                    <td class="cell">
+                        <input type="number" id="percentage" class="input" min="0" max="200" value="90" tabindex="6">
+                    </td>
+                </tr>
+            </table>
+            <div id="buttonsDiv">
+                <button class="calculateBtn">Calculate!</button>
+                <div class="listDiv hidden"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
